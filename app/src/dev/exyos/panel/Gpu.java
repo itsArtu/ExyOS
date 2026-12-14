@@ -476,7 +476,7 @@ final class Gpu {
         // paces its frames at the limit and PanelView asks the panel for its reported rate.
         // Keep 60 Hz on small-floor GPUs (e.g. 2-core Mali-G57) so high-refresh panels do not saturate them.
         float allowed = allowedRate(c, small);
-        int limit = RefreshMode.current(c).hz;
+        int limit = PerformanceProfile.bootLimit(c, RefreshMode.current(c).hz);
         if (limit > 0 && allowed > limit) allowed = limit;
         if (allowed >= 10) Collections.addAll(o, "--refresh", String.valueOf(Math.round(allowed)));
         return o;
@@ -524,7 +524,7 @@ final class Gpu {
      * limit where it is under what the screen allows, otherwise 0, nothing to pass.
      */
     static int limitedRate(Context c) {
-        int limit = RefreshMode.current(c).hz;
+        int limit = PerformanceProfile.bootLimit(c, RefreshMode.current(c).hz);
         return limit > 0 && allowedRate(c, false) > limit ? limit : 0;
     }
 
