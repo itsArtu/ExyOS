@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_wifi">Configuración Wi-Fi</string>
+    <string name="nav_location">Configuración de ubicación</string>
+    <string name="nav_switch">Cambiar sistema</string>
+    <string name="nav_restart">Mantén pulsado para reiniciar iOS</string>
+    <string name="nav_unavailable">Acceso no disponible</string>
+    <string name="nav_control">Centro de control</string>
+    <string name="nav_offline">Sin conexión</string>
+    <string name="nav_mobile">Datos móviles</string>
+    <string name="nav_ethernet">Ethernet</string>
+    <string name="nav_network">Red</string>
+    <string name="nav_online">Con conexión</string>
+    <string name="nav_limited">Sin verificar</string>
+    <string name="nav_enable_assist">Activar AssistiveTouch de iOS</string>
+    <string name="nav_control_hint">Pulsa para abrir el centro de control; mantén pulsado para las notificaciones</string>
+    <string name="nav_title">Acciones rápidas del sistema</string>
+    <string name="nav_detail">AssistiveTouch, Wi-Fi, ubicación y controles</string>
+    <string name="nav_button">Botón flotante de acciones rápidas</string>
+    <string name="nav_button_detail">Pulsa para abrir acciones; mantén pulsado para ir al inicio de iOS. Arrastra para moverlo.</string>
+    <string name="nav_confirm_restart">¿Reiniciar el sistema iOS actual?</string>
+    <string name="nav_back">Volver</string>
+    <string name="nav_switcher">Selector de aplicaciones</string>
+</resources>
