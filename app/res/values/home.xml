@@ -1,0 +1,13 @@
+<resources>
+<string name="home_subtitle">Your virtual system, ready when you are</string>
+<string name="home_system">System</string>
+<string name="home_start">Start or resume emulation</string>
+<string name="home_setup">Set up emulation</string>
+<string name="home_installed">Firmware installed</string>
+<string name="home_not_installed">Prepare firmware before starting</string>
+<string name="home_settings_detail">Graphics, devices and diagnostics</string>
+<string name="home_profile">Device profile</string>
+<string name="home_profile_detail">Recommended: 60 Hz and 2×. The system Vulkan driver is used; settings remain adjustable.</string>
+<string name="home_language">Language</string>
+<string name="home_system_language">Follow Android</string>
+</resources>
