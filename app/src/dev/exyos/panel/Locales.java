@@ -38,6 +38,11 @@ final class Locales {
         // The region and format locale is the first of the user's languages: Locale.getDefault()
         // can be a later one, the first this app has resources for.
         LocaleList all = LocaleList.getDefault();
+        // The app language is independent of the guest OS language.
+        if (android.os.Build.VERSION.SDK_INT >= 33) {
+            android.app.LocaleManager manager = c.getSystemService(android.app.LocaleManager.class);
+            if (manager != null) all = manager.getSystemLocales();
+        }
         Locale l = all.isEmpty() ? Locale.getDefault() : all.get(0);
         cmd.add("-locale");
         cmd.add(iosLocale(l));
