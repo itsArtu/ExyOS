@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="phone_display">Pantalla</string>
+    <string name="display_next_boot">Se aplica en el próximo arranque del iPhone.</string>
+    <string name="phone_zoom">Tamaño de interfaz</string>
+    <string name="phone_quality">Calidad de renderizado</string>
+    <string name="phone_points">%1$d pt de ancho · menos puntos amplían la interfaz</string>
+    <string name="phone_next_boot">Guardado. Reinicia el sistema para aplicar el cambio.</string>
+    <string name="phone_quality_auto">Automática · 2× con ahorro de batería al iniciar; de lo contrario 3×</string>
+</resources>
