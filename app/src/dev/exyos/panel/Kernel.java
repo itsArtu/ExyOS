@@ -96,6 +96,7 @@ final class Kernel {
             android.content.SharedPreferences prefs = c.getSharedPreferences(PhoneDisplay.PREFS, Context.MODE_PRIVATE);
             int quality = prefs.getInt(PhoneDisplay.SCALE, ScrollPacing.s24feProfile(android.os.Build.MANUFACTURER, android.os.Build.MODEL) ? 2 : 3);
             // 只在启动时读取一次，保证内核与 GPU 使用同一个分辨率。
+            quality = PerformanceProfile.bootQuality(c, quality);
             PowerManager power = quality == PhoneDisplay.AUTO ? c.getSystemService(PowerManager.class) : null;
             try {
                 display = new PhoneDisplay(prefs.getInt(PhoneDisplay.WIDTH, 390), quality,
