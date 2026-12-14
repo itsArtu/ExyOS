@@ -48,7 +48,8 @@ public final class HomeActivity extends Activity {
                 v -> startActivity(new Intent(this, SettingsActivity.class)));
         if (ScrollPacing.s24feProfile(Build.MANUFACTURER, Build.MODEL)) {
             LinearLayout profile = ui.card(body, getString(R.string.home_profile));
-            ui.row(profile, "Galaxy S24 FE", "Exynos 2400e / Xclipse 940", v -> {});
+            ui.text(profile, "Galaxy S24 FE", 20, ui.textPrimary, 12);
+            ui.text(profile, "Exynos 2400e / Xclipse 940", 15, ui.textSecondary, 4);
             ui.paragraph(body, getString(R.string.home_profile_detail));
         }
         if (Build.VERSION.SDK_INT >= 33) {
