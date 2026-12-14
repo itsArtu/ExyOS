@@ -279,6 +279,7 @@ final class Gpu {
     private static List<Driver> drivers(Context c, File home) {
         List<Driver> available = new ArrayList<>();
         available.add(Driver.SYSTEM);
+        if (ScrollPacing.s24feProfile(android.os.Build.MANUFACTURER, android.os.Build.MODEL)) return available;
         if (hasDriver(c, Driver.TURNIP)) available.add(Driver.TURNIP);
         if (hasDriver(c, Driver.PANVK)) available.add(Driver.PANVK);
         if (home != null) {
@@ -312,7 +313,7 @@ final class Gpu {
     }
 
     static boolean carriesTurnip(Context c) {
-        return hasDriver(c, Driver.TURNIP);
+        return !ScrollPacing.s24feProfile(android.os.Build.MANUFACTURER, android.os.Build.MODEL) && hasDriver(c, Driver.TURNIP);
     }
 
     private static List<String> driver(Context c, Driver drv) {
@@ -508,7 +509,7 @@ final class Gpu {
         static RefreshMode current(Context c) {
             android.content.SharedPreferences prefs = c.getSharedPreferences("panel", Context.MODE_PRIVATE);
             String saved = prefs.getString(PREF, null);
-            if (saved == null) return prefs.getBoolean(LEGACY_CAP_60, false) ? HZ60 : AUTO;
+            if (saved == null) return prefs.getBoolean(LEGACY_CAP_60, false) || ScrollPacing.s24feProfile(android.os.Build.MANUFACTURER, android.os.Build.MODEL) ? HZ60 : AUTO;
             try { return valueOf(saved); }
             catch (IllegalArgumentException e) { return AUTO; }
         }
