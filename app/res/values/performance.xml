@@ -1,0 +1,21 @@
+<resources>
+    <string name="profile_eco">Eco</string>
+    <string name="profile_balanced">Balanced</string>
+    <string name="profile_turbo">Turbo</string>
+    <string name="profile_ultra">Ultra</string>
+    <string name="profile_custom">Custom</string>
+    <string name="profile_note">Changes apply at the next guest boot. Turbo and Ultra are experimental.</string>
+    <string name="home_metrics">Device status</string>
+    <string name="home_stop">Stop emulation</string>
+    <string name="home_restart">Restart emulation</string>
+    <string name="home_stop_confirm">Stop the system? Unsaved work may be lost. Firmware and installed apps are retained.</string>
+    <string name="home_restart_confirm">Restart the system? Unsaved work may be lost.</string>
+    <string name="home_busy">Stopping system…</string>
+    <string name="home_thermal_guard">Thermal or battery saver limit will apply at next boot.</string>
+    <string name="home_last_sample">Last visible sample: %1$d FPS (%2$d s ago)</string>
+    <string name="home_metrics_note">RAM and thermal status are Android measurements. FPS is the last sample while the guest was visible.</string>
+    <string name="home_version">ExyOS R3 Alpha</string>
+    <string name="home_failed">Could not stop the system safely. Try again.</string>
+    <string name="home_running">System running (local process)</string>
+    <string name="home_stopped">No local running process detected</string>
+</resources>
