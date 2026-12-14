@@ -1,0 +1,22 @@
+<resources>
+    <string name="profile_eco">Eco</string>
+    <string name="profile_balanced">Equilibrado</string>
+    <string name="profile_turbo">Turbo</string>
+    <string name="profile_ultra">Ultra</string>
+    <string name="profile_custom">Personalizado</string>
+    <string name="profile_note">Los cambios se aplican al próximo arranque. Turbo y Ultra son experimentales.</string>
+    <string name="home_metrics">Estado del dispositivo</string>
+    <string name="home_stop">Detener emulación</string>
+    <string name="home_restart">Reiniciar emulación</string>
+    <string name="home_stop_confirm">¿Detener el sistema? Se pueden perder cambios sin guardar. Se conservan el firmware y las aplicaciones instaladas.</string>
+    <string name="home_restart_confirm">¿Reiniciar el sistema? Se pueden perder cambios sin guardar.</string>
+    <string name="home_busy">Deteniendo sistema…</string>
+    <string name="home_thermal_guard">Se aplicará un límite térmico o de ahorro de batería en el próximo arranque.</string>
+    <string name="home_last_sample">Última muestra visible: %1$d FPS (hace %2$d s)</string>
+    <string name="home_metrics_note">RAM y estado térmico son mediciones de Android. Los FPS corresponden a la última muestra con el sistema visible.</string>
+    <string name="home_version">ExyOS R3 Alpha</string>
+    <string name="home_failed">No se pudo detener el sistema. Inténtalo de nuevo.</string>
+    <string name="home_running">Sistema en ejecución (proceso local)</string>
+    <string name="home_stopped">No se detecta un proceso local en ejecución</string>
+    <string-array name="diag_heat"><item>Normal</item><item>Leve</item><item>Moderado</item><item>Severo</item><item>Crítico</item><item>Emergencia</item><item>Apagado</item></string-array>
+</resources>
